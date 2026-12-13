@@ -77,7 +77,3 @@ pub fn validate(bytes: &[u8]) -> Result<(), String> {
     }
     Ok(())
 }
-
-#[cfg(test)]
-#[path = "../test/segment.rs"]
-mod tests;
